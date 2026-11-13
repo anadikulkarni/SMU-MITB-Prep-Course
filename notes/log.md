@@ -41,3 +41,32 @@
     - caesar() helped me learn text indexing and loop-based manipulation.
     - is_palindrome() helped me learn troubleshooting
 - Learnt how the assert keyword works
+- Unit 1.2 done
+
+## 2026-11-5 - No Progress
+
+- No progress, Nilon's Gemine Enterprise presentation
+
+## 2026-11-6 - PDA Chapter 3
+
+- Startd PDA Chapter 3 (online for the first time, it's better online)
+
+## 2026-11-7 - Nothing (Hanging Out w Nushie Before Diwali Trip)
+
+## 2026-11-8 - PDA Chapter 3 pt. 2
+
+- Finished PDA Chapter 3
+
+## 2026-11-9 - HackerRank Data Types
+
+- Finished HackerRank Python basic data types
+- Wrote structures.py and learnt sorting by dict values and specific index in a nested list using lambda functions
+- Unit 1.3 done
+
+## 2026-11-10 - HackerRank Sets
+
+- Finished HackerRank Python sets
+
+## 2026-11-11 - HackerRack Collections
+
+- Finished HackerRank Python collections
