@@ -70,3 +70,12 @@
 ## 2026-11-11 - HackerRack Collections
 
 - Finished HackerRank Python collections
+
+## 2026-11-12 - No progress
+
+- :(
+
+## 2026-11-13 - No progress
+
+- :(
+
