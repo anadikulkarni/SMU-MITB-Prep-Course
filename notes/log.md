@@ -79,3 +79,11 @@
 
 - :(
 
+## 2026-11-14 - Comprehensions
+
+- Wrote custom comprehensions
+- Finished HackerRack Python Functionals
+
+## 2026-11-15 - More HackerRank
+
+- HackerRank Python Built-Ins
