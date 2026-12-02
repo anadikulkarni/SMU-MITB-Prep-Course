@@ -62,6 +62,7 @@ There is no build or lint step.
   - Phase 1 (days 1–30, weekday evenings) is Modules 0–3.
   - Phase 2 (days 31–60, full time) runs two tracks a day: Track A in the mornings (Modules 4 → 5 → 7 → 10) and Track B in the afternoons (Modules 6 → 8 → 9). The Module 11 capstone comes after both.
   - Units are numbered `module.unit`, such as Unit 7.4. Each unit has Read, Watch, Code and Practise steps and a "Done when" test, and every module ends with a checkpoint.
+- **`COURSE-60H.md` is a 60-hour edition** for the owner's remaining time, starting after Module 1. Its units are numbered `S<part>.<unit>`, such as Unit S3.6, and its work goes in `work/s1`–`work/s5`. It reuses some full-course units by linking to them (5.8, 6.1, 6.2, 6.3, 6.6, 7.13 and 8.6), so when one of those changes, check that the 60-hour edition still matches.
 - **`checkpoints/phase1/`** holds `exercises.py` (stubs the owner fills in) and `test_exercises.py` (the marking tests). Each task's comment names the unit that teaches it.
 - **`checkpoints/module5/make_messy_sales.py`** builds clean sales data, computes the answer key from the clean data, then corrupts the formatting in recoverable ways and adds duplicate rows. The answer key assumes the cleaning rules written in Unit 5.8 of `COURSE.md`, so the script and those rules must change together.
 - **The owner's files**: their work goes in `work/m0`–`work/m11` and `work/capstone/`, their session log in `notes/log.md`, and downloaded datasets in `data/`. Git ignores `data/` and the generated Module 5 files.
@@ -76,7 +77,7 @@ When asked to change `COURSE.md`:
 - Check the edition before citing chapters: PDA 3rd edition; the PyTorch edition of HOML (its chapter numbers differ from the Keras/TensorFlow editions, and SVMs are in Appendix C); *Fluent Python* 2nd edition (2022), which is the owner's copy (its chapter numbers differ from the 1st edition, so cite 2nd-edition numbers only); *Think Stats* 3rd edition; *OpenIntro Statistics* 4th edition; and ISLP, the Python edition.
 - Don't add Coursera courses, links or materials anywhere. The owner asked for this explicitly.
 - Only attribute something to SMU if it comes from SMU's own published material.
-- After editing, check that every `](#anchor)` link still matches a heading.
+- After editing, check that every `](#anchor)` link still matches a heading, including the `](COURSE.md#anchor)` links in `COURSE-60H.md`.
 
 ## Git
 
