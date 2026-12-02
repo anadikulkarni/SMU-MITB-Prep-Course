@@ -87,3 +87,35 @@
 ## 2026-11-15 - More HackerRank
 
 - HackerRank Python Built-Ins
+
+## 2026-11-16 - HackerRank
+
+- HackerRank Python Errors and Exceptions
+
+## 2026-11-17 - No Progress
+
+:(
+
+## 2026-11-18 - HackerRank
+
+- HackerRank Python Iterables
+
+## 2026-11-19 - No Progress
+
+:(
+
+## 2026-11-20 - Custom Code
+
+- Refactored tariff.py
+- Wrote generator function read_numbers
+- Wrote custom args/kwargs accepting function show()
+- Wrote two functions to understand the mutable default argument bug and understood why I should never use a mutable object as a default argument
+
+## 2026-11-21 - 2026-12-01 - Sickness!
+
+- Major flu, no progress
+
+## 2026-12-02 - Module 1 Done
+
+- Unit 1.6 done
+- Wrote wordstats.py
